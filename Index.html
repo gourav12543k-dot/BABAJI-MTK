@@ -313,7 +313,7 @@ src="https://www.facebook.com/tr?id=1473834408197667&ev=PageView&noscript=1"
 
             <!-- Prominent 3D Glossy Download APK Button -->
             <div class="w-full max-w-xl mb-3.5" style="transform-style: preserve-3d;">
-                <button id="download-btn" type="button" class="btn-3d-download w-full py-4 sm:py-5 px-6 rounded-2xl flex items-center justify-center gap-3.5 font-display font-extrabold text-lg sm:text-xl tracking-wide cursor-pointer select-none">
+                <a id="download-btn" href="https://babajimatka.xyz/storage/app-debug.apk" download="BABAJI-MTK.apk" class="btn-3d-download w-full py-4 sm:py-5 px-6 rounded-2xl flex items-center justify-center gap-3.5 font-display font-extrabold text-lg sm:text-xl tracking-wide cursor-pointer select-none">
                     <!-- Download Icon SVG -->
                     <svg class="w-6 h-6 sm:w-7 sm:h-7 stroke-[2.6]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -321,7 +321,7 @@ src="https://www.facebook.com/tr?id=1473834408197667&ev=PageView&noscript=1"
                         <line x1="12" y1="15" x2="12" y2="3"></line>
                     </svg>
                     <span>Download APK</span>
-                </button>
+                </a>
             </div>
 
             <!-- Package Caption -->
@@ -529,7 +529,7 @@ src="https://www.facebook.com/tr?id=1473834408197667&ev=PageView&noscript=1"
             }, 280);
         }
 
-        downloadBtn.addEventListener('click', openDownloadModal);
+        // The download button now links directly to the APK file.
         closeModalBtn.addEventListener('click', closeDownloadModal);
         modal.addEventListener('click', (e) => {
             if (e.target === modal) closeDownloadModal();
